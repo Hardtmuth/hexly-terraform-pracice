@@ -1,0 +1,1 @@
+https://ru.hexlet.io/courses/terraform-basics/lessons/overview/theory_unit
